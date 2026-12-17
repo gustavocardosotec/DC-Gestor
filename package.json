@@ -1,0 +1,10 @@
+{
+  "name": "dc-gestor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DC Gestor: orçamentos e cotação de materiais para eletricistas.",
+  "scripts": {
+    "css": "npx --yes tailwindcss@3.4.17 -c scripts/tailwind.config.js -i scripts/app.src.css -o css/app.css --minify",
+    "serve": "npx --yes serve ."
+  }
+}
